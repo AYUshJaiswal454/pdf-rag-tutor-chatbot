@@ -1,0 +1,5 @@
+venv/
+.gemini_key
+faiss_index/
+__pycache__/
+.DS_Store
